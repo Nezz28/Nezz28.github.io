@@ -76,3 +76,13 @@ if (year) year.textContent = String(new Date().getFullYear());
     });
   }
 })();
+
+
+/* Ensure the reveal animation also covers cards individually. */
+(() => {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+  document.querySelectorAll(".feature-card,.screenshot-card").forEach((el,index) => {
+    el.style.animationDelay = ((index % 4) * -0.8) + "s";
+  });
+})();
