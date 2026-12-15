@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#0b0d12"/>
-  <g transform="translate(32 32)">
-    <ellipse cx="-11" cy="-13" rx="10" ry="7" fill="#dbeafe" transform="rotate(-35 -11 -13)"/>
-    <ellipse cx="11" cy="-13" rx="10" ry="7" fill="#dbeafe" transform="rotate(35 11 -13)"/>
-    <ellipse cx="0" cy="3" rx="18" ry="16" fill="#facc15"/>
-    <path d="M-16 -4H16 M-17 5H17 M-12 14H12" stroke="#171717" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="-6" cy="-1" r="2" fill="#171717"/><circle cx="6" cy="-1" r="2" fill="#171717"/>
-    <path d="M-4 7Q0 10 4 7" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round"/>
-    <path d="M-5 -14L-9 -21 M5 -14L9 -21" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><path fill="#aea075" d="M0 0h256v256H0z"/><path fill="#15471f" d="M24 24h208v208H24z"/><path fill="#a6ec6a" d="M69.8 69.8h10.6v10.6h-10.6zM81.8 69.8h10.6v10.6h-10.6zM165.4 69.8h10.6v10.6h-10.6zM177.3 69.8h10.6v10.6h-10.6zM57.8 81.8h10.6v10.6h-10.6zM69.8 81.8h10.6v10.6h-10.6zM81.8 81.8h10.6v10.6h-10.6zM93.7 81.8h10.6v10.6h-10.6zM153.4 81.8h10.6v10.6h-10.6zM165.4 81.8h10.6v10.6h-10.6zM177.3 81.8h10.6v10.6h-10.6zM189.3 81.8h10.6v10.6h-10.6zM57.8 93.7h10.6v10.6h-10.6zM69.8 93.7h10.6v10.6h-10.6zM81.8 93.7h10.6v10.6h-10.6zM93.7 93.7h10.6v10.6h-10.6zM153.4 93.7h10.6v10.6h-10.6zM165.4 93.7h10.6v10.6h-10.6zM177.3 93.7h10.6v10.6h-10.6zM189.3 93.7h10.6v10.6h-10.6zM69.8 105.6h10.6v10.6h-10.6zM81.8 105.6h10.6v10.6h-10.6zM165.4 105.6h10.6v10.6h-10.6zM177.3 105.6h10.6v10.6h-10.6zM57.8 153.4h10.6v10.6h-10.6zM69.8 153.4h10.6v10.6h-10.6zM177.3 153.4h10.6v10.6h-10.6zM189.3 153.4h10.6v10.6h-10.6zM57.8 165.4h10.6v10.6h-10.6zM69.8 165.4h10.6v10.6h-10.6zM81.8 165.4h10.6v10.6h-10.6zM165.4 165.4h10.6v10.6h-10.6zM177.3 165.4h10.6v10.6h-10.6zM189.3 165.4h10.6v10.6h-10.6zM69.8 177.3h10.6v10.6h-10.6zM81.8 177.3h10.6v10.6h-10.6zM93.7 177.3h10.6v10.6h-10.6zM105.6 177.3h10.6v10.6h-10.6zM117.6 177.3h10.6v10.6h-10.6zM129.6 177.3h10.6v10.6h-10.6zM141.5 177.3h10.6v10.6h-10.6zM153.4 177.3h10.6v10.6h-10.6zM165.4 177.3h10.6v10.6h-10.6zM177.3 177.3h10.6v10.6h-10.6zM93.7 189.3h10.6v10.6h-10.6zM105.6 189.3h10.6v10.6h-10.6zM117.6 189.3h10.6v10.6h-10.6zM129.6 189.3h10.6v10.6h-10.6zM141.5 189.3h10.6v10.6h-10.6zM153.4 189.3h10.6v10.6h-10.6z"/></svg>

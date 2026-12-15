@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natrux : macro Bee Swarm Simulator pour Linux (Sober)</title>
+<meta name="description" content="Macro Bee Swarm Simulator gratuite et open source pour Linux. Natrux rejoue les trajets de Natro Macro dans Roblox avec Sober, sur Fedora et Nobara.">
+<meta name="google-site-verification" content="ycZA4bCT0P7YGi0Y8GRLzANXo5QPfHE3v0C-ZGrmAck">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://nezz28.github.io/fr/">
+<link rel="alternate" hreflang="en" href="https://nezz28.github.io/">
+<link rel="alternate" hreflang="fr" href="https://nezz28.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://nezz28.github.io/">
+<meta name="theme-color" content="#facc15">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Natrux">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Natrux : macro Bee Swarm Simulator pour Linux (Sober)">
+<meta property="og:description" content="Macro Bee Swarm Simulator gratuite et open source pour Linux. Natrux rejoue les trajets de Natro Macro dans Roblox avec Sober, sur Fedora et Nobara.">
+<meta property="og:url" content="https://nezz28.github.io/fr/">
+<meta property="og:image" content="https://nezz28.github.io/assets/images/natrux-share-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Natrux, une macro Bee Swarm Simulator pour Linux, avec un motif de récolte dessiné sur un champ vert">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Natrux : macro Bee Swarm Simulator pour Linux (Sober)">
+<meta name="twitter:description" content="Macro Bee Swarm Simulator gratuite et open source pour Linux. Natrux rejoue les trajets de Natro Macro dans Roblox avec Sober, sur Fedora et Nobara.">
+<meta name="twitter:image" content="https://nezz28.github.io/assets/images/natrux-share-fr.png">
+<meta name="twitter:image:alt" content="Natrux, une macro Bee Swarm Simulator pour Linux, avec un motif de récolte dessiné sur un champ vert">
+<link rel="preload" href="/assets/fonts/geist-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215">
+<script type="module" src="/assets/js/main.js?v=20261215"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://nezz28.github.io/#site",
+   "url": "https://nezz28.github.io/",
+   "name": "Natrux",
+   "inLanguage": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://nezz28.github.io/#natrux",
+   "name": "Natrux",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Bee Swarm Simulator macro",
+   "operatingSystem": "Linux (Fedora, Nobara)",
+   "softwareRequirements": "Fedora or Nobara, Sober",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "downloadUrl": "https://github.com/Nezz28/Natrux/releases",
+   "softwareHelp": "https://nezz28.github.io/fr/natro-macro-linux/",
+   "sameAs": "https://github.com/Nezz28/Natrux",
+   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+   "image": "https://nezz28.github.io/assets/images/natrux-logo.png",
+   "screenshot": [
+    "https://nezz28.github.io/assets/images/gather.png",
+    "https://nezz28.github.io/assets/images/collect.png",
+    "https://nezz28.github.io/assets/images/planters.png",
+    "https://nezz28.github.io/assets/images/quests.png"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Nezz27",
+    "url": "https://github.com/Nezz28"
+   },
+   "url": "https://nezz28.github.io/fr/",
+   "description": "Macro Bee Swarm Simulator gratuite et open source pour Linux. Natrux rejoue les trajets de Natro Macro dans Roblox avec Sober, sur Fedora et Nobara."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://nezz28.github.io/fr/#questions",
+   "inLanguage": "fr",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Est-ce que Natro Macro marche sur Linux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Natro Macro est faite pour Windows, avec AutoHotkey. Natrux est une autre application, pour Linux, qui lit les fichiers de trajets et de motifs d'origine de Natro et les joue elle-même. Tu as les mêmes parcours, sans Windows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce que ça marche avec Sober ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, Natrux est faite pour Sober. Tu installes Sober, tu t'y connectes à Roblox, et Natrux joue dans cette fenêtre ou en arrière-plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Sur quelles distributions Linux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fedora et Nobara. L'installateur utilise dnf : il ne marche pas tel quel sur Ubuntu, Arch ou d'autres distributions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce que ça marche avec Wayland ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Natrux voit le jeu grâce au partage d'écran PipeWire, comme OBS ou Discord. Ton bureau te demande une seule fois quel écran partager."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce que Natrux utilise mon compte Roblox ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elle ne demande jamais ton mot de passe ni ton compte. Elle va sur internet seulement pour chercher les mises à jour sur GitHub et, si tu en configures un, pour envoyer des messages à ton webhook Discord."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce que je peux être banni avec une macro ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Personne ne peut te promettre que non. Natrux n'est ni faite ni approuvée par Roblox ou par les créateurs de Bee Swarm Simulator, et tu l'utilises à tes risques."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "C'est vraiment gratuit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Natrux est open source sous licence GNU GPL v3, comme Natro Macro, dont elle reprend les trajets, les motifs et les valeurs par défaut."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="honey">
+<header class="wrap top">
+<a class="brand" href="/fr/"><img src="/favicon.svg" alt="" width="40" height="40">Natrux</a>
+<nav aria-label="Principal">
+<a class="wide" href="/fr/#install">Installer</a>
+<a href="/fr/natro-macro-linux/">Guide</a>
+<a class="wide" href="/fr/#questions">Questions</a>
+<a href="https://github.com/Nezz28/Natrux">GitHub</a>
+<a href="/" hreflang="en" lang="en" aria-label="EN, View this page in English">EN</a>
+</nav>
+</header>
+</div>
+<main id="main">
+<div class="honey">
+<section class="wrap hero">
+<div>
+<h1>La macro Bee Swarm Simulator pour Linux</h1>
+<p class="lead">Natrux récolte, rend les quêtes, combat les boss et s’occupe de tes planteurs dans Roblox avec Sober. Elle suit les trajets et les motifs de Natro Macro, depuis une vraie application faite pour Fedora et Nobara.</p>
+<div class="actions"><a class="btn" href="#install">Installer Natrux</a><a class="plain" href="https://github.com/Nezz28/Natrux">Voir le code sur GitHub</a></div>
+<p class="note">Gratuit et open source. Projet non officiel, ni fait ni soutenu par la NatroTeam.</p>
+</div>
+<div>
+<div class="board" data-board><canvas width="520" height="480" role="img" aria-label="Un champ vert vu de dessus, où un carré jaune suit le motif de récolte choisi et allume les fleurs derrière lui"></canvas></div>
+<fieldset class="picker" data-picker hidden>
+<legend>Choisis un motif de récolte</legend>
+<div class="pills">
+<label><input type="radio" name="pattern" value="CornerXSnake" checked><span>CornerXSnake</span></label>
+<label><input type="radio" name="pattern" value="e_lol"><span>e_lol</span></label>
+<label><input type="radio" name="pattern" value="Snake"><span>Snake</span></label>
+<label><input type="radio" name="pattern" value="XSnake"><span>XSnake</span></label>
+<label><input type="radio" name="pattern" value="Squares"><span>Squares</span></label>
+<label><input type="radio" name="pattern" value="Diamonds"><span>Diamonds</span></label>
+<label><input type="radio" name="pattern" value="Lines"><span>Lines</span></label>
+<label><input type="radio" name="pattern" value="Fork"><span>Fork</span></label>
+<label><input type="radio" name="pattern" value="Auryn"><span>Auryn</span></label>
+<label><input type="radio" name="pattern" value="SuperCat"><span>SuperCat</span></label>
+<label><input type="radio" name="pattern" value="Slimline"><span>Slimline</span></label>
+<label><input type="radio" name="pattern" value="Stationary"><span>Stationary</span></label>
+</div>
+</fieldset>
+<div class="board-foot"><p>Ce sont les vrais parcours des fichiers de Natro, en taille M et largeur 3. Un carré = une case du jeu.</p><button type="button" data-toggle data-play="Lecture" data-pause="Pause" hidden>Pause</button></div>
+</div>
+</section>
+</div>
+
+<section class="wrap band" id="features">
+<h2>Tout dans une seule fenêtre</h2>
+<p class="lead">Active ce que tu veux, appuie sur <kbd>F1</kbd> et Natrux tourne en boucle. Elle récolte dans tes champs, puis fait le reste entre deux récoltes dès qu’un temps de recharge est fini. L’application est en anglais.</p>
+<div class="pills tabs" data-tabs role="tablist" aria-label="Les parties de l’application" hidden>
+<button type="button" role="tab" id="tab-gather" aria-controls="app-gather">Gather</button>
+<button type="button" role="tab" id="tab-collect" aria-controls="app-collect">Collect</button>
+<button type="button" role="tab" id="tab-planters" aria-controls="app-planters">Planters</button>
+<button type="button" role="tab" id="tab-quests" aria-controls="app-quests">Quests</button>
+<button type="button" role="tab" id="tab-boost" aria-controls="app-boost">Boost</button>
+<button type="button" role="tab" id="tab-beesmas" aria-controls="app-beesmas">Beesmas</button>
+</div>
+<div class="panels">
+<article class="panel" id="app-gather" aria-labelledby="h-gather">
+<div>
+<h3 id="h-gather">Récolter dans les 17 champs</h3>
+<p>Choisis tes champs, et les réglages de Natro pour chacun se chargent tout seuls.</p>
+<ul>
+<li>12 motifs, de CornerXSnake à Stationary</li>
+<li>Aller au canon ou à pied, retour à pied ou par reset</li>
+<li>Arroseurs de Basic à Supreme, avec correction de la dérive</li>
+<li>Lit ton sac et rentre convertir quand il est plein</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/gather.png" aria-label="Ouvrir l’image en grand (Gather)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/gather-1180.webp 1180w, /assets/images/gather-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/gather-crop.webp" width="800" height="400" alt="L&#x27;onglet Gather de Natrux avec Pine Tree et Sunflower activés et les réglages de motif, de taille et d&#x27;arroseur du champ" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+<article class="panel" id="app-collect" aria-labelledby="h-collect">
+<div>
+<h3 id="h-collect">Distributeurs, boss et insectes</h3>
+<p>Natrux suit chaque temps de recharge et ramasse tout au passage.</p>
+<ul>
+<li>Wealth Clock, distributeurs, Ant Pass, Robo Pass et Memory Match</li>
+<li>Tournée des insectes&nbsp;: araignées, coccinelles, scarabées, mante, scorpions, loup-garou</li>
+<li>Vicious Bee, Mondo Chick, King Beetle, Stump Snail et Coconut Crab</li>
+<li>Pour une nouvelle amulette&nbsp;: garder l’ancienne, prendre la meilleure ou décider toi-même</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/collect.png" aria-label="Ouvrir l’image en grand (Collect)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/collect-1180.webp 1180w, /assets/images/collect-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/collect-crop.webp" width="800" height="484" alt="L&#x27;onglet Collect de Natrux&nbsp;: la liste des distributeurs avec leur temps de recharge, Wealth Clock et Strawberry Dispenser activés" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+<article class="panel" id="app-planters" aria-labelledby="h-planters">
+<div>
+<h3 id="h-planters">Les planteurs, à la main ou en automatique</h3>
+<p>Natrux pose les planteurs de ton inventaire, les récolte et ramasse le butin.</p>
+<ul>
+<li>Manual&nbsp;: tu choisis le planteur et le champ, avec jusqu’à 9 cycles</li>
+<li>Planters+&nbsp;: Natrux choisit selon tes nectars, tes priorités et les planteurs et champs que tu autorises</li>
+<li>Les temps de récolte suivent les formules de Natro</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/planters.png" aria-label="Ouvrir l’image en grand (Planters)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/planters-1180.webp 1180w, /assets/images/planters-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/planters-crop.webp" width="785" height="725" alt="L&#x27;écran Planters+ de Natrux&nbsp;: les nectars par ordre de priorité, avec un pourcentage minimum pour chacun" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+<article class="panel" id="app-quests" aria-labelledby="h-quests">
+<div>
+<h3 id="h-quests">Des quêtes qui se font toutes seules</h3>
+<p>Natrux lit ton journal de quêtes, rend celles qui sont finies, prend la suivante et récolte là où il faut.</p>
+<ul>
+<li>Black Bear, Polar Bear, Bucko Bee et Riley Bee</li>
+<li>Donne à tes abeilles exactement ce qu’il manque</li>
+<li>Laisse un champ qui prend trop de temps et y revient plus tard</li>
+<li>Brown Bear et Honey Bee n’y sont pas encore</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/quests.png" aria-label="Ouvrir l’image en grand (Quests)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/quests-1180.webp 1180w, /assets/images/quests-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/quests-crop.webp" width="800" height="494" alt="L&#x27;onglet Quests de Natrux avec Polar Bear et Bucko Bee activés" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+<article class="panel" id="app-boost" aria-labelledby="h-boost">
+<div>
+<h3 id="h-boost">Les boosts au bon moment</h3>
+<p>Le booster de champ, puis la récolte tout de suite, tant que le boost dure.</p>
+<ul>
+<li>Boosters de champ bleu, rouge et Mountain Top</li>
+<li>Auto Field Boost avec les dés et les glitters</li>
+<li>Objets de la barre, chacun avec son minuteur</li>
+<li>Sticker Stack et Wind Shrine</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/boost.png" aria-label="Ouvrir l’image en grand (Boost)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/boost-1180.webp 1180w, /assets/images/boost-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/boost-crop.webp" width="715" height="430" alt="L&#x27;onglet Boost de Natrux&nbsp;: les cases de la barre d&#x27;objets, chacune avec un minuteur en secondes" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+<article class="panel" id="app-beesmas" aria-labelledby="h-beesmas">
+<div>
+<h3 id="h-beesmas">Prête pour Beesmas</h3>
+<p>La page Beesmas s’occupe de l’événement, et deux thèmes de Noël habillent l’application.</p>
+<ul>
+<li>Stockings, Beesmas Feast, Candles, Samovar, Lid Art et d’autres</li>
+<li>La machine à neige et la Honey Wreath</li>
+<li>Winter Memory Match</li>
+</ul>
+</div>
+<figure class="shot"><a href="/assets/images/beesmas.png" aria-label="Ouvrir l’image en grand (Beesmas)"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/beesmas-1180.webp 1180w, /assets/images/beesmas-1960.webp 1960w" sizes="(min-width: 78rem) 53rem, (min-width: 62rem) calc(100vw - 27rem), calc(100vw - 4rem)" width="1180" height="760">
+<img src="/assets/images/beesmas-crop.webp" width="800" height="465" alt="La page Beesmas de Natrux dans son thème de Noël vert et rouge, avec les collectes de l&#x27;événement et leur temps de recharge" loading="lazy" decoding="async"></picture></a></figure>
+</article>
+</div>
+</section>
+
+<section class="rule" id="background">
+<div class="wrap band">
+<div class="split">
+<div>
+<h2>Elle joue en arrière-plan, tu gardes ton PC</h2>
+<p class="lead">Roblox tourne dans son propre écran virtuel, créé par gamescope. Les touches et les clics ne vont que dans cet écran&nbsp;: ta souris et ton clavier restent libres.</p>
+</div>
+<figure class="shot"><picture>
+<source media="(min-width: 40rem)" type="image/webp" srcset="/assets/images/background-card.webp" width="1400" height="664">
+<img src="/assets/images/background-crop.webp" width="800" height="95" alt="Les réglages du mode arrière-plan de Natrux, avec le bouton Start game in background" loading="lazy" decoding="async"></picture></figure>
+</div>
+<dl class="facts">
+<div><dt>Elle rejoint le jeu toute seule</dt><dd>Lance le jeu en arrière-plan&nbsp;: Natrux ouvre Bee Swarm et prend une ruche si tu n’en as pas.</dd></div>
+<div><dt>Tu peux quand même regarder</dt><dd>L’onglet Gather montre le jeu en direct.</dd></div>
+<div><dt>Elle revient</dt><dd>Après une déconnexion ou une expulsion AFK, Natrux rejoint la partie. Si ta connexion est coupée, elle attend.</dd></div>
+<div><dt>Elle te prévient sur Discord</dt><dd>Si tu veux&nbsp;: des messages d’état, un rapport chaque heure et une mention quand elle a besoin de toi.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="honey" id="install">
+<div class="wrap band">
+<h2>Trois commandes pour l’installer</h2>
+<p class="lead">Il te faut Fedora ou Nobara, et Roblox qui tourne déjà avec <a href="https://sober.vinegarhq.org">Sober</a>.</p>
+<div class="split">
+<ol class="steps">
+<li><h3>Lance l’installateur</h3><p>Il installe ce qui manque avec dnf et demande ton mot de passe sudo. Si git n’est pas là&nbsp;: <code>sudo dnf install git</code>.</p><div class="code"><pre><code>git clone https://github.com/Nezz28/Natrux.git
+cd Natrux
+bash install.sh</code></pre><button type="button" data-copy="Copié" data-failed="Copie à la main" hidden>Copier</button></div></li>
+<li><h3>Déconnecte-toi de ta session, puis reconnecte-toi</h3><p>L’autorisation du clavier ne marche qu’après ça.</p></li>
+<li><h3>Ouvre Natrux et appuie sur F1</h3><p>Elle est dans ton menu d’applications. Règle d’abord ta case de ruche et ta vitesse dans l’onglet Hive.</p></li>
+</ol>
+<aside class="warn">
+<h3>À savoir avant d’installer</h3>
+<p>Pour appuyer sur les touches et voir F1, F2 et F3, l’installateur t’ajoute au groupe <code>input</code> de Linux. Tant que c’est actif, n’importe quel programme que tu lances peut lire ce que tu tapes. Ne lance que des programmes de confiance.</p>
+<p><code>bash uninstall.sh</code> annule ce réglage.</p>
+</aside>
+</div>
+<div class="actions"><a class="btn" href="/fr/natro-macro-linux/">Lire le guide complet</a></div>
+</div>
+</section>
+
+<section class="wrap band faq" id="questions">
+<h2>Questions</h2>
+<div class="qa">
+<details><summary>Est-ce que Natro Macro marche sur Linux&nbsp;?</summary><p>Natro Macro est faite pour Windows, avec AutoHotkey. Natrux est une autre application, pour Linux, qui lit les fichiers de trajets et de motifs d’origine de Natro et les joue elle-même. Tu as les mêmes parcours, sans Windows.</p></details>
+<details><summary>Est-ce que ça marche avec Sober&nbsp;?</summary><p>Oui, Natrux est faite pour Sober. Tu installes Sober, tu t’y connectes à Roblox, et Natrux joue dans cette fenêtre ou en arrière-plan.</p></details>
+<details><summary>Sur quelles distributions Linux&nbsp;?</summary><p>Fedora et Nobara. L’installateur utilise dnf&nbsp;: il ne marche pas tel quel sur Ubuntu, Arch ou d’autres distributions.</p></details>
+<details><summary>Est-ce que ça marche avec Wayland&nbsp;?</summary><p>Oui. Natrux voit le jeu grâce au partage d’écran PipeWire, comme OBS ou Discord. Ton bureau te demande une seule fois quel écran partager.</p></details>
+<details><summary>Est-ce que Natrux utilise mon compte Roblox&nbsp;?</summary><p>Elle ne demande jamais ton mot de passe ni ton compte. Elle va sur internet seulement pour chercher les mises à jour sur GitHub et, si tu en configures un, pour envoyer des messages à ton webhook Discord.</p></details>
+<details><summary>Est-ce que je peux être banni avec une macro&nbsp;?</summary><p>Personne ne peut te promettre que non. Natrux n’est ni faite ni approuvée par Roblox ou par les créateurs de Bee Swarm Simulator, et tu l’utilises à tes risques.</p></details>
+<details><summary>C’est vraiment gratuit&nbsp;?</summary><p>Oui. Natrux est open source sous licence GNU GPL v3, comme Natro Macro, dont elle reprend les trajets, les motifs et les valeurs par défaut.</p></details>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<nav aria-label="Pied de page">
+<a href="/fr/">Accueil</a>
+<a href="/fr/natro-macro-linux/">Guide</a>
+<a href="https://github.com/Nezz28/Natrux">GitHub</a>
+<a href="https://github.com/Nezz28/Natrux/releases">Versions</a>
+<a href="https://github.com/Nezz28/Natrux/blob/master/CHANGELOG.md">Nouveautés</a>
+<a href="https://github.com/Nezz28/Natrux/issues">Signaler un problème</a>
+<a href="/" hreflang="en" lang="en">English</a>
+</nav>
+<p>Natrux est faite par Nezz27, avec Claude (Anthropic). C’est un projet indépendant, sans lien avec Roblox, Bee Swarm Simulator ou la NatroTeam.</p>
+<p>Les trajets, les motifs et les valeurs par défaut viennent de <a href="https://github.com/NatroTeam/NatroMacro">Natro Macro</a>, de la NatroTeam, sous licence GNU GPL v3. Les polices Geist sont de Vercel, sous licence SIL Open Font License.</p>
+</div>
+</footer>
+</body>
+</html>

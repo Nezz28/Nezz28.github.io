@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natro Macro on Linux: setup guide with Sober | Natrux</title>
+<meta name="description" content="Want Natro Macro on Linux? How to play its paths and patterns in Bee Swarm Simulator with Natrux and Sober: install, first settings and fixes.">
+<meta name="google-site-verification" content="ycZA4bCT0P7YGi0Y8GRLzANXo5QPfHE3v0C-ZGrmAck">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://nezz28.github.io/natro-macro-linux/">
+<link rel="alternate" hreflang="en" href="https://nezz28.github.io/natro-macro-linux/">
+<link rel="alternate" hreflang="fr" href="https://nezz28.github.io/fr/natro-macro-linux/">
+<link rel="alternate" hreflang="x-default" href="https://nezz28.github.io/natro-macro-linux/">
+<meta name="theme-color" content="#facc15">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Natrux">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Natro Macro on Linux: setup guide with Sober | Natrux">
+<meta property="og:description" content="Want Natro Macro on Linux? How to play its paths and patterns in Bee Swarm Simulator with Natrux and Sober: install, first settings and fixes.">
+<meta property="og:url" content="https://nezz28.github.io/natro-macro-linux/">
+<meta property="og:image" content="https://nezz28.github.io/assets/images/natrux-share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Natrux, a Bee Swarm Simulator macro for Linux, with a gathering pattern drawn on a green field">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Natro Macro on Linux: setup guide with Sober | Natrux">
+<meta name="twitter:description" content="Want Natro Macro on Linux? How to play its paths and patterns in Bee Swarm Simulator with Natrux and Sober: install, first settings and fixes.">
+<meta name="twitter:image" content="https://nezz28.github.io/assets/images/natrux-share-en.png">
+<meta name="twitter:image:alt" content="Natrux, a Bee Swarm Simulator macro for Linux, with a gathering pattern drawn on a green field">
+<link rel="preload" href="/assets/fonts/geist-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215">
+<script type="module" src="/assets/js/main.js?v=20261215"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://nezz28.github.io/natro-macro-linux/#article",
+   "headline": "Natro Macro on Linux, with Sober",
+   "description": "Want Natro Macro on Linux? How to play its paths and patterns in Bee Swarm Simulator with Natrux and Sober: install, first settings and fixes.",
+   "inLanguage": "en",
+   "url": "https://nezz28.github.io/natro-macro-linux/",
+   "mainEntityOfPage": "https://nezz28.github.io/natro-macro-linux/",
+   "image": "https://nezz28.github.io/assets/images/natrux-share-en.png",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "author": {
+    "@type": "Person",
+    "name": "Nezz27",
+    "url": "https://github.com/Nezz28"
+   },
+   "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://nezz28.github.io/#natrux",
+    "name": "Natrux",
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "Bee Swarm Simulator macro",
+    "operatingSystem": "Linux (Fedora, Nobara)",
+    "softwareRequirements": "Fedora or Nobara, Sober",
+    "isAccessibleForFree": true,
+    "offers": {
+     "@type": "Offer",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    "downloadUrl": "https://github.com/Nezz28/Natrux/releases",
+    "softwareHelp": "https://nezz28.github.io/natro-macro-linux/",
+    "sameAs": "https://github.com/Nezz28/Natrux",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "image": "https://nezz28.github.io/assets/images/natrux-logo.png",
+    "screenshot": [
+     "https://nezz28.github.io/assets/images/gather.png",
+     "https://nezz28.github.io/assets/images/collect.png",
+     "https://nezz28.github.io/assets/images/planters.png",
+     "https://nezz28.github.io/assets/images/quests.png"
+    ],
+    "author": {
+     "@type": "Person",
+     "name": "Nezz27",
+     "url": "https://github.com/Nezz28"
+    },
+    "url": "https://nezz28.github.io/",
+    "description": "Free, open source Bee Swarm Simulator macro for Linux. Natrux plays Natro Macro's paths and patterns in Roblox through Sober, on Fedora and Nobara."
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Natrux",
+     "item": "https://nezz28.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Natro Macro on Linux, with Sober",
+     "item": "https://nezz28.github.io/natro-macro-linux/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="honey">
+<header class="wrap top">
+<a class="brand" href="/"><img src="/favicon.svg" alt="" width="40" height="40">Natrux</a>
+<nav aria-label="Main">
+<a class="wide" href="/#install">Install</a>
+<a href="/natro-macro-linux/" aria-current="page">Guide</a>
+<a class="wide" href="/#questions">Questions</a>
+<a href="https://github.com/Nezz28/Natrux">GitHub</a>
+<a href="/fr/natro-macro-linux/" hreflang="fr" lang="fr" aria-label="FR, Voir cette page en français">FR</a>
+</nav>
+</header>
+</div>
+<main id="main">
+<div class="honey">
+<div class="wrap">
+<div class="guide-head">
+<div>
+<h1>Natro Macro on Linux, with Sober</h1>
+<p class="lead">Natro Macro is a Windows macro written in AutoHotkey. Natrux is a separate Linux app that reads Natro’s original files and plays them in Bee Swarm Simulator. This guide takes you from nothing to your first gather.</p>
+</div>
+<nav class="toc" aria-label="On this page">
+<ul>
+<li><a href="#same">What you keep from Natro</a></li>
+<li><a href="#install">Install Natrux</a></li>
+<li><a href="#first">Your first gather</a></li>
+<li><a href="#background">Play in the background</a></li>
+<li><a href="#fixes">Common problems</a></li>
+<li><a href="#safety">Safety and privacy</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="wrap guide">
+<section id="same">
+<h2>What you keep from Natro</h2>
+<p>If you already know Natro Macro, most of Natrux will look familiar.</p>
+<dl class="pairs">
+<div><dt>Paths</dt><dd>Natro’s own <code>.ahk</code> files, for going to all 17 fields and walking back. If one doesn’t work for you, you can record your own.</dd></div>
+<div><dt>Patterns and field settings</dt><dd>The 12 patterns and Natro’s defaults for each field load by themselves.</dd></div>
+<div><dt>Planters</dt><dd>Manual and Planters+, with Natro’s tables and formulas.</dd></div>
+<div><dt>Discord report</dt><dd>An hourly report in the style of Natro’s StatMonitor.</dd></div>
+<div><dt>What’s different</dt><dd>It runs on Linux with its own interface, and can play in a background screen. Brown Bear and Honey Bee quests aren’t there yet.</dd></div>
+</dl>
+
+</section>
+
+<section id="install">
+<h2>Install Natrux</h2>
+<p>You need Fedora or Nobara, <a href="https://sober.vinegarhq.org">Sober</a> with Roblox working in it, and git.</p>
+<ol class="steps">
+<li><h3>Run these three commands</h3><p>The installer adds the packages Natrux needs and asks for your sudo password.</p><div class="code"><pre><code>git clone https://github.com/Nezz28/Natrux.git
+cd Natrux
+bash install.sh</code></pre><button type="button" data-copy="Copied" data-failed="Select and copy" hidden>Copy</button></div></li>
+<li><h3>Log out, then log back in</h3><p>The keyboard permission only starts working after that.</p></li>
+<li><h3>Open Natrux</h3><p>Find it in your app menu, or run <code>./lancer.sh</code> in its folder.</p></li>
+</ol>
+<h3>Without git</h3><p>Download the ZIP of the latest version from the <a href="https://github.com/Nezz28/Natrux/releases">Releases page</a>, unzip it, and run <code>bash install.sh</code> inside. New features reach git first.</p><h3>Updates</h3><p>Natrux looks for updates when it opens and offers to install them. By hand, run <code>git pull</code> in its folder. Your settings and recorded paths are kept.</p>
+</section>
+
+<section id="first">
+<h2>Your first gather</h2>
+
+<ol class="steps">
+<li><h3>Set up Roblox like for Natro</h3><p>Camera mode on Classic, movement mode on Default (keyboard), shift lock off. Full screen is best: press <kbd>F11</kbd> in Sober.</p></li>
+<li><h3>Fill in the Hive tab</h3><p>Your hive slot (1 is the closest to the ramp), your walking speed without boosts (Esc, then stats), your sprinkler and how many bees you have.</p></li>
+<li><h3>Test what Natrux sees</h3><p>Stand in front of your hive, then go to Settings, Detection, Test. It should find the hive and the Make Honey button.</p></li>
+<li><h3>Test the keys</h3><p>Go to Settings, Keys, Test movement, then press <kbd>F8</kbd> in Roblox. If a direction is wrong, click Detect next to that key.</p></li>
+<li><h3>Pick your fields and start</h3><p>On the Gather tab, choose your fields, then press <kbd>F1</kbd>. <kbd>F2</kbd> pauses and <kbd>F3</kbd> stops.</p></li>
+</ol>
+
+</section>
+
+<section id="background">
+<h2>Play in the background</h2>
+<p>Close your normal Roblox first. Then go to Settings, Background, and click Start game in background. Roblox opens in its own virtual screen, made by gamescope, and joins Bee Swarm by itself.</p><p>Keys and clicks only go to that screen, so you can use your PC for something else. The Gather tab shows the game live.</p><p>If you don’t have a hive yet, Natrux claims one: your slot first, or else the first free one.</p>
+
+</section>
+
+<section id="fixes">
+<h2>Common problems</h2>
+
+<dl class="pairs">
+<div><dt>“Cannot open /dev/uinput”</dt><dd>Run <code>bash install.sh</code> again, then log out and back in.</dd></div>
+<div><dt>F1, F2 and F3 do nothing</dt><dd>Log out and back in: the <code>input</code> group isn’t active yet.</dd></div>
+<div><dt>The character doesn’t move</dt><dd>The Roblox window has to be in front, unless you use background mode.</dd></div>
+<div><dt>The camera faces the wrong way after a reset</dt><dd>Settings, Detection, Test a reset.</dd></div>
+<div><dt>Stuck at the hive, with the camera going up and down</dt><dd>Settings, Detection, Test: the capture should say <code>pipewire (Wayland)</code>. If it doesn’t, run the installer again.</dd></div>
+<div><dt>It misses the cannon</dt><dd>Choose the Walk method on the Hive tab.</dd></div>
+<div><dt>It doesn’t stop in the right spot</dt><dd>Check your walking speed. If it’s right, record your own path in Settings, Paths.</dd></div>
+<div><dt>The wrong number is typed when feeding bees</dt><dd>Settings, Keys, Typing numbers: choose With Shift (AZERTY).</dd></div>
+</dl>
+<p>Something else going wrong? <a href="https://github.com/Nezz28/Natrux/issues">Report it on GitHub</a>.</p>
+
+</section>
+
+<section id="safety">
+<h2>Safety and privacy</h2>
+<p>Natrux never asks for your Roblox account. It only goes online to check GitHub for updates and to reach your Discord webhook, if you set one up. Pictures of your screen stay on your PC, unless you choose to send a screenshot to your own Discord channel.</p>
+<aside class="warn"><h3>One thing to know before you install</h3><p>To press keys and see F1, F2 and F3, the installer adds you to Linux’s <code>input</code> group. While that’s on, any program you run can read what you type. Only run programs you trust.</p><p><code>bash uninstall.sh</code> takes it back.</p></aside>
+
+</section>
+</div>
+</main>
+<footer class="foot">
+<div class="wrap">
+<nav aria-label="Footer">
+<a href="/">Home</a>
+<a href="/natro-macro-linux/">Guide</a>
+<a href="https://github.com/Nezz28/Natrux">GitHub</a>
+<a href="https://github.com/Nezz28/Natrux/releases">Releases</a>
+<a href="https://github.com/Nezz28/Natrux/blob/master/CHANGELOG.md">What’s new</a>
+<a href="https://github.com/Nezz28/Natrux/issues">Report a problem</a>
+<a href="/fr/natro-macro-linux/" hreflang="fr" lang="fr">Français</a>
+</nav>
+<p>Natrux is made by Nezz27, with Claude (Anthropic). It is an independent project, not affiliated with Roblox, Bee Swarm Simulator or the NatroTeam.</p>
+<p>Paths, patterns and default values come from <a href="https://github.com/NatroTeam/NatroMacro">Natro Macro</a> by the NatroTeam, under the GNU GPL v3. The Geist fonts are by Vercel, under the SIL Open Font License.</p>
+</div>
+</footer>
+</body>
+</html>

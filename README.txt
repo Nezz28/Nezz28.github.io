@@ -1,15 +1,40 @@
-# Natrux website
+Natrux website
+==============
 
-Static landing page for Natrux, ready for GitHub Pages.
+Source of https://nezz28.github.io, the site of the Natrux macro (https://github.com/Nezz28/Natrux).
+Plain HTML, CSS and JavaScript: nothing to build. GitHub Pages publishes the "main" branch as it is,
+so every push goes live within a few minutes.
 
-## Publish with GitHub Pages
+Pages
+  index.html                        home, English
+  fr/index.html                     home, French
+  natro-macro-linux/index.html      setup guide, English
+  fr/natro-macro-linux/index.html   setup guide, French
+  404.html                          shown when an address doesn't exist
 
-1. Create a new **public** repository named exactly `Nezz28.github.io`.
-2. Upload `index.html` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. GitHub Pages should publish the site at `https://nezz28.github.io/`.
+When you change a text
+  - Change it in both languages.
+  - The questions on the home page are also written in the JSON-LD block at the top of the same file.
+    Keep both the same.
+  - Update <lastmod> for that page in sitemap.xml.
 
-The canonical URL is already set to `https://nezz28.github.io/`.
-The screenshots load directly from the `Nezz28/Natrux` repository's `main` branch.
+When you change style.css or main.js
+  - Change the number after "?v=" in the 5 HTML files, so browsers load the new file.
+
+Do not delete
+  - google23615b18a1fc8ebb.html and the "google-site-verification" line of each page:
+    they prove to Google Search Console that the site is yours.
+
+Pictures (assets/images)
+  NAME.png         full window, opened when you click a picture
+  NAME-1180.webp   same picture, light, for computers (NAME-1960.webp for sharp screens)
+  NAME-crop.webp   part of the window, for phones
+  natrux-share-*   picture shown when the link is shared (Discord, X...)
+
+Try it on your PC before pushing
+  python3 -m http.server 8000
+  then open http://localhost:8000
+
+Credits
+  assets/js/patterns.js is worked out from the pattern files of Natro Macro (NatroTeam), GNU GPL v3.
+  The Geist fonts are by Vercel, SIL Open Font License (assets/fonts/OFL.txt).
