@@ -25,6 +25,11 @@ Do not delete
   - google23615b18a1fc8ebb.html and the "google-site-verification" line of each page:
     they prove to Google Search Console that the site is yours.
 
+Scripts (assets/js)
+  main.js          pattern board, app tabs, copy buttons
+  motion.js        pixel animations, switched off for people who ask for less motion
+  patterns.js      walks of the gathering patterns
+
 Pictures (assets/images)
   NAME.png         full window, opened when you click a picture
   NAME-1180.webp   same picture, light, for computers (NAME-1960.webp for sharp screens)

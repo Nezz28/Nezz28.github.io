@@ -49,7 +49,7 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
 /* Header */
 .top { display: flex; align-items: center; gap: 0.25rem; min-height: 4rem; }
 .brand { display: flex; align-items: center; min-height: 2.75rem; gap: 0.6rem; margin-right: auto; font-weight: 700; font-size: 1.1875rem; letter-spacing: -0.02em; text-decoration: none; }
-.brand img { width: 2rem; height: 2rem; }
+.brand svg { width: 2rem; height: 2rem; }
 .top nav { display: flex; }
 .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding-inline: 0.6rem; font-size: 1rem; text-decoration: none; }
 .top nav a:hover, .top nav a[aria-current] { text-decoration: underline; }
@@ -103,7 +103,6 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
 .facts { margin-top: 2rem; display: grid; gap: 1.5rem; }
 .facts dt, .qa dt { font-weight: 700; font-size: 1.1875rem; letter-spacing: -0.01em; line-height: 1.3; }
 .facts dd, .qa dd { margin-top: 0.35rem; color: var(--muted); max-width: 40rem; }
-.rule { border-top: 1px solid var(--line); }
 
 /* Install */
 .steps { margin-top: 2rem; list-style: none; counter-reset: step; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
@@ -169,6 +168,64 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
 .lost { min-height: 100vh; display: grid; align-content: center; gap: 1.5rem; padding-block: 2rem; }
 .lost img { width: 8rem; }
 
+/* ---------- Motion: everything moves in pixels, like the field ---------- */
+
+/* The logo blinks when the page opens, and when you point at it */
+.eyes { transform-box: fill-box; transform-origin: center; animation: blink 0.28s steps(3) 1.2s 2; }
+.brand:hover .eyes { animation: blink-again 0.28s steps(3) 2; }
+@keyframes blink { 50% { transform: scaleY(0.12); } }
+@keyframes blink-again { 50% { transform: scaleY(0.12); } }
+
+/* Pixel edges between the coloured bands, and the strip of field */
+[data-edge] { position: relative; }
+.edge { position: absolute; left: 0; top: calc(100% - 1px); z-index: 1; width: 100%; height: 2.25rem; pointer-events: none; }
+.strip { display: block; width: 100%; height: 5rem; }
+
+/* The white pill slides from one choice to the next */
+.pills { position: relative; }
+.thumb { position: absolute; left: 0; top: 0; border-radius: 1.4rem; background: var(--text); transition: transform 0.28s cubic-bezier(0.3, 0.9, 0.3, 1), width 0.28s cubic-bezier(0.3, 0.9, 0.3, 1); }
+.pills.slides label, .pills.slides button { z-index: 1; position: relative; }
+.pills.slides input:checked + span, .pills.slides button[aria-selected="true"] { background: none; }
+.pills span, .pills button { transition: color 0.2s; }
+.btn, .pill { transition: background-color 0.2s, transform 0.12s; }
+.btn:active, .code button:active, .board-foot button:active { transform: scale(0.96); }
+
+/* Screenshots are uncovered block by block */
+.reveal { overflow: hidden; }
+.reveal img { transition: border-color 0.2s; }
+.reveal a:hover img { border-color: var(--honey); }
+.reveal.waiting img { clip-path: inset(0 100% 0 0); }
+.reveal.shown img { animation: uncover 0.6s steps(14) both; }
+@keyframes uncover { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* The squares of a list light up one after the other */
+.grow li::before { animation: light 0.36s steps(4) both; animation-delay: calc(var(--i, 0) * 90ms); }
+@keyframes light { from { transform: scale(0); background: var(--leaf); } 60% { background: var(--leaf); } to { transform: none; } }
+
+/* Steps: a trail of pixels follows you down */
+.steps.trail > li { position: relative; }
+.steps.trail > li::before { z-index: 1; align-self: start; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; font-size: 1.25rem; line-height: 1; border: 2px solid currentColor; transition: background-color 0.2s, color 0.2s; }
+.steps.trail > li.reached::before { background: var(--honey); border-color: var(--honey); color: var(--ink); }
+.honey .steps.trail > li.reached::before { background: var(--ink); border-color: var(--ink); color: var(--honey); }
+.steps .code { z-index: 1; }
+.track { --on: var(--honey); --off: var(--line); position: absolute; left: 0.875rem; top: 2.75rem; bottom: -1.5rem; width: 0.5rem; background: repeating-linear-gradient(var(--off) 0 0.5rem, transparent 0.5rem 0.75rem); }
+.honey .track { --on: var(--ink); --off: rgb(9 9 11 / 0.16); }
+.steps > li > .track { grid-column: 1; }
+.track i { position: absolute; inset: 0 0 auto; height: 0; background: repeating-linear-gradient(var(--on) 0 0.5rem, transparent 0.5rem 0.75rem); }
+.track b { position: absolute; left: -0.25rem; width: 1rem; height: 1rem; background: var(--leaf); border: 2px solid var(--field); display: none; }
+.track.walking b { display: block; }
+
+/* Questions open smoothly where the browser knows how */
+.qa { interpolate-size: allow-keywords; }
+.qa details::details-content { height: 0; overflow: clip; transition: height 0.3s ease, content-visibility 0.3s allow-discrete; }
+.qa details[open]::details-content { height: auto; }
+.qa summary::after { transition: transform 0.3s; }
+.qa details[open] summary::after { transform: rotate(180deg); }
+
+/* The field at the bottom of the page draws the logo's smile */
+.smile { display: block; width: 8rem; height: 8rem; margin-bottom: 1.5rem; padding: 0; border: 0.75rem solid var(--frame); background: var(--field); cursor: pointer; }
+.smile canvas { width: 100%; height: 100%; }
+
 @media (min-width: 40rem) {
   .wrap { padding-inline: 2rem; }
   .top .wide { display: inline-flex; }
@@ -185,10 +242,14 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
 }
 
 @media (min-width: 62rem) {
+  .edge { height: 3.75rem; }
+  .strip { height: 7.5rem; }
+  .foot .wrap { position: relative; }
+  .smile { position: absolute; right: 2rem; top: 0; width: 10rem; height: 10rem; margin: 0; }
   body { font-size: 1.125rem; }
   .band { padding-block: 6.5rem; }
   .top { min-height: 5rem; gap: 1rem; }
-  .brand img { width: 2.5rem; height: 2.5rem; }
+  .brand svg { width: 2.5rem; height: 2.5rem; }
   .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 33rem); gap: 4rem; align-items: center; padding-block: 1.5rem 5rem; }
   .hero .lead, .lead { font-size: 1.25rem; }
   .pills:not(.tabs) { flex-wrap: wrap; border-radius: 1.6rem; }
@@ -213,4 +274,7 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
   .guide section > h2 + * { margin-top: 0; }
 }
 
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after, *::details-content { animation: none !important; transition: none !important; }
+}

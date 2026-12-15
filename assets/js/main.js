@@ -1,6 +1,7 @@
 /* Natrux website: the pattern board, the app tabs and the copy buttons.
    Without JavaScript the page stays complete: every tab is shown one after the other. */
 import { patterns } from "./patterns.js";
+import { slide, uncover } from "./motion.js";
 
 /* ---------- Pattern board ---------- */
 const board = document.querySelector("[data-board]");
@@ -101,7 +102,9 @@ if (board) {
   });
   const picker = document.querySelector("[data-picker]");
   picker.hidden = false;
+  const move = slide(picker.querySelector(".pills"), () => picker.querySelector("input:checked").parentElement);
   picker.addEventListener("change", e => {
+    move();
     load(e.target.value);
     e.target.closest("label").scrollIntoView({ block: "nearest", inline: "center" });
     draw();
@@ -114,13 +117,16 @@ const tabs = document.querySelector("[data-tabs]");
 if (tabs) {
   const buttons = [...tabs.querySelectorAll("button")];
   const panels = buttons.map(b => document.getElementById(b.getAttribute("aria-controls")));
+  let move = () => {};
   const select = (i, focus) => {
     buttons.forEach((b, n) => {
       b.setAttribute("aria-selected", String(n === i));
       b.tabIndex = n === i ? 0 : -1;
       panels[n].hidden = n !== i;
     });
+    move();
     if (focus) {
+      uncover(panels[i]);
       buttons[i].focus({ preventScroll: true });
       tabs.scrollTo({ left: buttons[i].offsetLeft - (tabs.clientWidth - buttons[i].offsetWidth) / 2 });
     }
@@ -134,6 +140,7 @@ if (tabs) {
   });
   tabs.hidden = false;
   select(0);
+  move = slide(tabs, () => tabs.querySelector('[aria-selected="true"]'));
 }
 
 /* ---------- Copy buttons ---------- */
